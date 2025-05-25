@@ -1,0 +1,2 @@
+Para ejecutar el localmente, utiliza el siguiente comando:
+python -m streamlit run app.py
